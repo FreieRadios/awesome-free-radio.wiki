@@ -13,3 +13,7 @@ These projects are used and/or developed by free radio stations.
 ## Other resources
 
 * [Awesome Broadcasting](https://github.com/ebu/awesome-broadcasting) - A curated list of amazingly awesome open source resources for broadcasters.
+
+## Remarks
+
+* pushing via git works - Yay :-)
