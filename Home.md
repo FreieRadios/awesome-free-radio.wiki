@@ -14,6 +14,10 @@ These projects are used and/or developed by free radio stations.
 
 * [Awesome Broadcasting](https://github.com/ebu/awesome-broadcasting) - A curated list of amazingly awesome open source resources for broadcasters.
 
+## Hardware projects
+
+* [Studioguard] (studioguard.eu) - audio technology for visually impaired [explain video] (https://www.youtube.com/watch?v=CKWSHuKffW4)
+
 ## Remarks
 
 * pushing via git works - Yay :-)
