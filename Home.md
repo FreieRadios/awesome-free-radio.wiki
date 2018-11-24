@@ -21,3 +21,4 @@ These projects are used and/or developed by free radio stations.
 ## Remarks
 
 * pushing via git works - Yay :-)
+* und auch Nichtprogrammierer kriegen das gebacken :-) juhu
