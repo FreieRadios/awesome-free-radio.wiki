@@ -14,10 +14,15 @@ These projects are used and/or developed by free radio stations.
 * [Comba](https://github.com/FreieRadios/comba) - Comba is a modular server-side system for automation of broadcast and rebroadcasts for community radio.
 * [RadioCo](https://github.com/RadioCorax/radioco) - RadioCo is a radio management application that makes easy scheduling, live recording, publishing...
 * [radio calendar management system](https://github.com/rapilodev/racalmas) - racalmas is a scheduling management system
+* [LOHROthek](https://git.hack-hro.de/lohro/lohrothek/) - full solution for radio management in development, firsts aspects on content, programm and broadcast preperation. Including vue.js frontend for online publication (Mediathek)
+* [Freie Radio API](https://git.hack-hro.de/lohro/bfr-api) - developing a "common" language for the free radio ecosystem
+* [Open Audio Search](https://openaudiosearch.org/) - full text search engine for audio using automated speech recognition to transcribe audio to text. RSS feeds can be used to ingest content from different sources. Search results are played directly at time mark found.
+
 
 ## Other resources
 
 * [Awesome Broadcasting](https://github.com/ebu/awesome-broadcasting) - A curated list of amazingly awesome open source resources for broadcasters.
+* [radioaktiv knowledge & link collection](https://github.com/radioaktiv/knowledge) - more awesome ressources
 
 ## Remarks
 
