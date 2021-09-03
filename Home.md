@@ -16,7 +16,7 @@ These projects are used and/or developed by free radio stations.
 * [radio calendar management system](https://github.com/rapilodev/racalmas) - racalmas is a scheduling management system
 * [LOHROthek](https://git.hack-hro.de/lohro/lohrothek/) - full solution for radio management in development, firsts aspects on content, programm and broadcast preperation. Including vue.js frontend for online publication (Mediathek)
 * [Freie Radio API](https://git.hack-hro.de/lohro/bfr-api) - developing a "common" language for the free radio ecosystem
-* [Open Audio Search](https://openaudiosearch.org/) - full text search engine for audio using automated speech recognition to transcribe audio to text. RSS feeds can be used to ingest content from different sources. Search results are played directly at time mark found.
+* [Open Audio Search](https://openaudiosearch.org/) - search engine for audio. It can index RSS feeds and use automatic speech recognition to extract text from audio. User can play results directly as OAS jumping right to search result snippets.
 
 
 ## Other resources
